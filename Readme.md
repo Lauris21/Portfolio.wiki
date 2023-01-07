@@ -18,6 +18,15 @@ Tiene modo oscuro y modo claro; un diseño totalmente responsive; y un formulari
 
 
 ![skills mobile page](https://res.cloudinary.com/dh9z8mk2j/image/upload/v1673134320/Other/Screenshot_2023-01-08_at_00.29.47_eyygj3.png)
+
+
+![projects mobile page](https://res.cloudinary.com/dh9z8mk2j/image/upload/v1673134327/Other/Screenshot_2023-01-08_at_00.30.00_e3oapa.png)
+
+
+![Contact mobile page](https://res.cloudinary.com/dh9z8mk2j/image/upload/v1673134332/Other/Screenshot_2023-01-08_at_00.30.44_irdwma.png)
+
+
+![not found page](https://res.cloudinary.com/dh9z8mk2j/image/upload/v1673134337/Other/Screenshot_2023-01-08_at_00.31.52_gusmq1.png)
 ***
 
 
